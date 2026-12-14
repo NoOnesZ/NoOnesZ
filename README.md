@@ -10,6 +10,7 @@ Building **Windows desktop utilities (C# / .NET)**, **Roblox ecosystem tools**, 
 | :--- | :--- | :--- | :--- |
 | [**RoMulti-RobloxInstance**](https://github.com/NoOnesZ/RoMulti-RobloxInstance) | **Core App** — Windows x64 Roblox multi-instance manager with Live Interactive Window Stage, AFK Saver, and crash detection. | `C#` `.NET` `Win32` | ![Release](https://img.shields.io/github/v/release/NoOnesZ/RoMulti-RobloxInstance?label=release&style=flat-square) ![Stars](https://img.shields.io/github/stars/NoOnesZ/RoMulti-RobloxInstance?style=flat-square) |
 | &emsp;↳ [**Clover-Retribution-Event-Watcher**](https://github.com/NoOnesZ/Clover-Retribution-Event-Watcher) | **RoMulti Extension** *(+ Android)* — OCR chat event watcher for Clover Retribution with real-time Discord alerts. | `C#` `OCR` `Android` | ![Stars](https://img.shields.io/github/stars/NoOnesZ/Clover-Retribution-Event-Watcher?style=flat-square) |
+| &emsp;↳ [**FischMacro**](https://github.com/NoOnesZ/FischMacro) | **Standalone & RoMulti Extension** — External Roblox Fisch macro with kinetic-energy center-lock PD, slash/dimming immunity, WinRT OCR, and live Color Lab. | `C#` `OCR` `Win32` | ![Release](https://img.shields.io/github/v/release/NoOnesZ/FischMacro?label=release&style=flat-square) ![Stars](https://img.shields.io/github/stars/NoOnesZ/FischMacro?style=flat-square) |
 
 ---
 
