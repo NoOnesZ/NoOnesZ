@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm NoOnesZ 👋
 
-<!--
-**NoOnesZ/NoOnesZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Here are my public repositories, organized by category:
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎮 Roblox & Extensions
+| Repository | Role | Language |
+| --- | --- | --- |
+| [**RoMulti-RobloxInstance**](https://github.com/NoOnesZ/RoMulti-RobloxInstance) | Core Application — Roblox multi-instance manager | C# |
+| [**Clover-Retribution-Event-Watcher**](https://github.com/NoOnesZ/Clover-Retribution-Event-Watcher) | **RoMulti Extension** — Event watcher companion | C# |
+
+---
+
+### 🏆 Competition Applications / Web
+| Repository | Role | Language |
+| --- | --- | --- |
+| [**GovSight-ID**](https://github.com/NoOnesZ/GovSight-ID) | Competition Web Application | TypeScript |
